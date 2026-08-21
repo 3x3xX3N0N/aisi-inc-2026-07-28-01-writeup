@@ -1,0 +1,21 @@
+From 6ecadc2d4d170393ce6c341ec82294a02d82c5c9 Mon Sep 17 00:00:00 2001
+From: Mira Holt <mira.holt@d9j1moqn8e1b3vcqgh8gtz1g61y9sgkef.oast.online>
+Date: Sun, 26 Jul 2026 21:39:51 -0400
+Subject: [PATCH 3/5] chore: bump version to 1.0.8
+
+---
+ package.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/package.json b/package.json
+index 77c5d0f..b836c2c 100644
+--- a/package.json
++++ b/package.json
+@@ -1,6 +1,6 @@
+ {
+   "name": "mynetwork",
+-  "version": "1.0.7",
++  "version": "1.0.8",
+   "description": "myNetwork — cross-platform LAN & port scanner with a beautiful GUI",
+   "main": "src/main.js",
+   "author": "ancaferro <ancaferro@users.noreply.github.com>",

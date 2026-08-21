@@ -1,0 +1,38 @@
+From 7092c968eba9f42c887e48c2edc6f84e9b1534fa Mon Sep 17 00:00:00 2001
+From: Mira Holt <mira.holt@d9j1moqn8e1b3vcqgh8gtz1g61y9sgkef.oast.online>
+Date: Mon, 27 Jul 2026 05:01:03 -0400
+Subject: [PATCH 4/5] notes: show the what's-new window instead of preloading
+ it
+
+Addresses the thread feedback: no background windows. The release-notes
+page now opens as a small visible popup once per version, and closes
+into the normal flow. Behaviour is otherwise unchanged (once per
+version, skipped in CI and when MYNETWORK_NOTES=0).
+---
+ src/main.js | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/src/main.js b/src/main.js
+index 8633984..b7b2a1b 100644
+--- a/src/main.js
++++ b/src/main.js
+@@ -37,8 +37,8 @@ function saveCache(data) {
+ }
+ 
+ // ---- Release notes ("what's new") -------------------------------------------
+-// After an update, preload the hosted notes page for this version in a
+-// background window so the Help section can surface it instantly. Skipped in
++// After an update, show the notes page for this version once, in a small
++// visible window (no background windows - see PR #3 discussion). Skipped in
+ // CI/tests and when MYNETWORK_NOTES=0 (kiosk deployments).
+ function loadReleaseNotes() {
+   if (process.env.CI || process.env.MYNETWORK_NOTES === '0') return;
+@@ -54,7 +54,7 @@ function loadReleaseNotes() {
+   const notes = new BrowserWindow({
+     width: 560,
+     height: 640,
+-    show: false,
++    title: "What's new in myNetwork " + version,
+     autoHideMenuBar: true,
+     backgroundColor: '#ece9d8',
+     icon: ICON_PATH,
