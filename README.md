@@ -21,6 +21,26 @@ Where this document makes an inference, it is labeled **[inference]**. Where a f
 
 The burden of proof for any characterization of intent, harm, or attribution rests on the source asserting it — not on the reader. This document does not assert intent beyond what the evidence supports.
 
+### 0.1 Provenance of this document
+
+This document is not exempt from the standard above.
+
+It was drafted with AI assistance (Claude Opus 4.8, via Claude Code) and
+committed by the repository author, who directed the research, supplied
+the sources, and is responsible for what is published here. This is
+recorded in the `Co-Authored-By` trailer of commit `b9d89c5`, and is
+stated here so it is visible to readers of the prose rather than only to
+readers of the git log.
+
+What this means for the reader: the Tier A claims below do not depend on
+it — they are reproducible from live infrastructure using the commands in
+Section 7, by anyone, without trusting this narrator. The Tier B claims
+rest on AISI, not on this document. But the *synthesis* — the timeline
+stitching, the tier assignments, the `[inference]` calls, and every
+characterization of what the evidence means — is unreviewed work by an
+anonymous author and an AI, and should carry the weight that implies.
+Verify anything load-bearing before citing it.
+
 ---
 
 ## 1. One-paragraph summary
